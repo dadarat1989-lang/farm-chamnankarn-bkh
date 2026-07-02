@@ -1,0 +1,113 @@
+:root {
+  /* Brand palette: เขียวอมฟ้า (teal) accent, พื้นหลังเหลืองอ่อน (light yellow) */
+  --bg-page: #FDF8E3;
+  --bg-surface: #FFFDF3;
+  --bg-surface-2: #FFFFFF;
+  --bg-sidebar: #FBF3C9;
+
+  --teal-50: #E1F5EE;
+  --teal-100: #9FE1CB;
+  --teal-200: #5DCAA5;
+  --teal-400: #1D9E75;
+  --teal-600: #0F6E56;
+  --teal-800: #085041;
+  --teal-900: #04342C;
+
+  --accent: var(--teal-600);
+  --accent-hover: var(--teal-800);
+  --accent-bg: var(--teal-50);
+  --accent-text: var(--teal-800);
+
+  --text-primary: #2B2A22;
+  --text-secondary: #6B6A57;
+  --text-muted: #9B9A82;
+
+  --border: #EAE1AE;
+  --border-strong: #DCCF8A;
+
+  --danger-bg: #FBE3E1;
+  --danger-text: #A3352C;
+  --warning-bg: #FBEFC9;
+  --warning-text: #8A6A13;
+  --success-bg: #E1F5EE;
+  --success-text: #0F6E56;
+
+  --radius: 10px;
+  --radius-lg: 14px;
+  --font-sans: 'Sarabun', -apple-system, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--bg-page);
+  color: var(--text-primary);
+}
+
+button, input, select, textarea {
+  font-family: var(--font-sans);
+  font-size: 14px;
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface-2);
+  color: var(--text-primary);
+  border-radius: var(--radius);
+  padding: 8px 14px;
+  transition: background 0.15s ease;
+}
+button:hover { background: var(--accent-bg); }
+
+button.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #FFFFFF;
+}
+button.primary:hover { background: var(--accent-hover); }
+
+button.ghost {
+  background: transparent;
+  border-color: transparent;
+}
+button.ghost:hover { background: var(--accent-bg); }
+
+input[type="text"], input[type="password"], input[type="date"], select, textarea {
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  padding: 8px 10px;
+  background: var(--bg-surface-2);
+  color: var(--text-primary);
+  width: 100%;
+}
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-bg);
+}
+
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-weight: 500;
+}
+.badge-danger { background: var(--danger-bg); color: var(--danger-text); }
+.badge-warning { background: var(--warning-bg); color: var(--warning-text); }
+.badge-success { background: var(--success-bg); color: var(--success-text); }
+.badge-neutral { background: var(--accent-bg); color: var(--accent-text); }
+
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--border); }
+th { color: var(--text-secondary); font-weight: 500; }
